@@ -8,7 +8,7 @@
       "repository": "https://github.com/RyuuMeow/Pixiv-Plugin.git",
       "author": "RyuuMeow",
       "channel": "stable",
-      "tags": ["images", "pixiv"]
+      "tags": ["images", "illustrations"]
     },
     {
       "id": "ehentai",
@@ -16,6 +16,13 @@
       "author": "RyuuMeow",
       "channel": "stable",
       "tags": ["gallery", "torrent"]
+    },
+    {
+      "id": "x",
+      "repository": "https://github.com/RyuuMeow/X-Plugin.git",
+      "author": "RyuuMeow",
+      "channel": "stable",
+      "tags": ["images", "videos"]
     }
   ]
 }
