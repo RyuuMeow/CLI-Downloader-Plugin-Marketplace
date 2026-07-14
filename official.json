@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "source": "official",
+  "plugins": [
+    {
+      "id": "pixiv",
+      "repository": "https://github.com/RyuuMeow/Pixiv-Plugin.git",
+      "author": "RyuuMeow",
+      "channel": "stable",
+      "tags": ["images", "pixiv"]
+    },
+    {
+      "id": "ehentai",
+      "repository": "https://github.com/RyuuMeow/EHentai-Plugin.git",
+      "author": "RyuuMeow",
+      "channel": "stable",
+      "tags": ["gallery", "torrent"]
+    }
+  ]
+}
