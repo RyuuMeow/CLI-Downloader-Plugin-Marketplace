@@ -1,0 +1,25 @@
+name: Validate plugin catalogs
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install schema validator
+        run: python -m pip install check-jsonschema==0.37.4
+      - name: Validate JSON Schema
+        run: check-jsonschema --schemafile schemas/catalog.schema.json official.json community.json
+      - name: Validate catalog policy and plugin metadata
+        run: python scripts/validate_catalogs.py

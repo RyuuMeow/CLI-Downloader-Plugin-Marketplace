@@ -1,4 +1,5 @@
 {
+  "$schema": "./schemas/catalog.schema.json",
   "schema_version": 1,
   "source": "official",
   "plugins": [
