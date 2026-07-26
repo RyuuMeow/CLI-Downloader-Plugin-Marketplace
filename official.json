@@ -23,6 +23,13 @@
       "author": "RyuuMeow",
       "channel": "stable",
       "tags": ["images", "videos"]
+    },
+    {
+      "id": "douyin",
+      "repository": "https://github.com/RyuuMeow/Douyin-Plugin.git",
+      "author": "RyuuMeow",
+      "channel": "stable",
+      "tags": ["images", "videos"]
     }
   ]
 }
